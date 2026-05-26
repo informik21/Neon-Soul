@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-neon-pink: #ff4b91;
+  --color-neon-cyan: #00f0ff;
+  --color-neon-purple: #ba25ff;
+}
+
+@layer utilities {
+  .neon-text-pink {
+    text-shadow: 0 0 8px rgba(255, 75, 145, 0.6), 0 0 20px rgba(255, 75, 145, 0.3);
+  }
+  .neon-text-cyan {
+    text-shadow: 0 0 8px rgba(0, 240, 255, 0.6), 0 0 20px rgba(0, 240, 255, 0.3);
+  }
+  .neon-border-pink {
+    box-shadow: 0 0 10px rgba(255, 75, 145, 0.3), inset 0 0 10px rgba(255, 75, 145, 0.3);
+    border-color: rgba(255, 75, 145, 0.8);
+  }
+  .neon-border-cyan {
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.3), inset 0 0 10px rgba(0, 240, 255, 0.3);
+    border-color: rgba(0, 240, 255, 0.8);
+  }
+  .neon-glow-card {
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.9), 0 0 20px rgba(255, 75, 145, 0.05);
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+

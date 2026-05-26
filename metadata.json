@@ -1,0 +1,6 @@
+{
+  "name": "Neon Soul",
+  "description": "A cybernetic high-end mixology lounge and bar with a gorgeous Neo-Tokyo aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
